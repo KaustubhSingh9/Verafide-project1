@@ -1,0 +1,8 @@
+Operating Systems - Deadlocks (Lecture 4)
+A deadlock occurs when a set of processes are blocked because each process is holding a resource and waiting for another resource acquired by some other process.
+
+Four Necessary Conditions for Deadlock (Coffman Conditions):
+1. Mutual Exclusion: At least one resource must be held in a non-shareable mode.
+2. Hold and Wait: A process is holding at least one resource and waiting to acquire additional resources held by other processes.
+3. No Preemption: Resources cannot be forcibly taken away; they must be released voluntarily.
+4. Circular Wait: A closed chain of processes exists where each process holds a resource needed by the next process in the chain.
